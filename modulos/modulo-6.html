@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aprenda as metodologias ágeis, o framework Scrum, XP, Kanban, TDD e como funcionam as estimativas com Story Points.">
+  <meta name="theme-color" content="#1769aa">
+  <title>Metodologias Ágeis | Engenharia de Software</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="module-page">
+  <main class="module-shell" data-module="6">
+    <div class="module-nav" aria-label="Navegação do curso">
+      <a href="../index.html">← Início do curso</a>
+    </div>
+    <header class="module-header">
+      <div class="eyebrow">Módulo 6 de 11</div>
+      <h1>Metodologias Ágeis e Scrum</h1>
+      <p class="module-lead">Entenda como o desenvolvimento ágil revolucionou a indústria de software, focando em entregas rápidas, adaptação a mudanças e colaboração com o cliente.</p>
+      <div class="module-meta">
+        <span class="pill">🎯 Dominar os frameworks de mercado</span>
+        <span class="pill" data-module-status>Em andamento</span>
+      </div>
+      <div class="progress-panel" aria-label="Progresso do módulo">
+        <div class="progress-row"><span>Progresso</span><strong data-progress-percent>0%</strong></div>
+        <div class="progress-track"><span class="progress-fill" data-progress-fill></span></div>
+      </div>
+    </header>
+
+<section class="section">
+  <h2>1. O que é Desenvolvimento Ágil?</h2>
+  <p>O desenvolvimento ágil não é apenas um processo, mas uma filosofia de trabalho. Ele nasceu para resolver o problema dos modelos tradicionais (como o Cascata), que eram lentos e não lidavam bem com mudanças de requisitos no meio do caminho.</p>
+  <div class="definition">
+    <strong>Os 4 Valores do Manifesto Ágil:</strong>
+    <ul>
+      <li><strong>Indivíduos e interações</strong> mais que processos e ferramentas;</li>
+      <li><strong>Software em funcionamento</strong> mais que documentação abrangente;</li>
+      <li><strong>Colaboração com o cliente</strong> mais que negociação de contratos;</li>
+      <li><strong>Responder a mudanças</strong> mais que seguir um plano rígido.</li>
+    </ul>
+  </div>
+  <p>No ágil, as etapas de especificação, projeto e implementação são intercaladas. A documentação é reduzida ao essencial, e o software é entregue em pequenos incrementos para gerar feedback contínuo.</p>
+</section>
+
+<section class="section">
+  <h2>2. O Framework Scrum</h2>
+  <p>O <strong>Scrum</strong> é a metodologia ágil mais popular do mercado. Ele organiza o trabalho em ciclos curtos chamados <strong>Sprints</strong> (que variam de 1 semana a 1 mês, sendo 2 semanas o mais comum). O objetivo de cada Sprint é entregar um incremento de software funcional.</p>
+
+  <div class="step-grid">
+    <div class="step"><strong>Product Owner (PO)</strong><span>Representa o cliente. Define e prioriza o Backlog do Produto para maximizar o valor.</span></div>
+    <div class="step"><strong>Scrum Master</strong><span>O facilitador. Remove impedimentos e garante que a equipe siga os princípios do Scrum.</span></div>
+    <div class="step"><strong>Time de Desenvolvimento</strong><span>Profissionais multifuncionais (devs, QA, designers) que executam o trabalho técnico.</span></div>
+  </div>
+
+  <h3>O Ciclo do Sprint</h3>
+  <p>O trabalho flui do <strong>Backlog</strong> (lista de desejos) para a <strong>Sprint Planning</strong> (onde se escolhe o que será feito), passa pela <strong>Sprint</strong> (desenvolvimento diário com reuniões rápidas chamadas <em>Daily Scrums</em>) e termina com a <strong>Review</strong> (apresentação do resultado) e a <strong>Retrospectiva</strong> (melhoria do processo).</p>
+</section>
+
+<section class="section">
+  <h2>3. Outros Métodos e Práticas Ágeis</h2>
+  <div class="step-grid">
+    <div class="step"><strong>XP (Extreme Programming)</strong><span>Foca na qualidade técnica. Introduziu práticas como Programação em Pares (Pair Programming), TDD e Integração Contínua.</span></div>
+    <div class="step"><strong>Kanban</strong><span>Foca no fluxo contínuo. Usa um quadro visual com colunas (A Fazer, Em Progresso, Concluído) e limita o Trabalho em Progresso (WIP).</span></div>
+    <div class="step"><strong>FDD (Feature Driven Development)</strong><span>Desenvolvimento focado em funcionalidades. Modelagem ágil com entregas curtas baseadas em features.</span></div>
+    <div class="step"><strong>TDD (Test-Driven Development)</strong><span>Desenvolvimento guiado a testes. O desenvolvedor escreve o teste automatizado antes de escrever o código.</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>4. Estimativas e Terminologia</h2>
+  <p>Uma das maiores mudanças do ágil é a forma de estimar o trabalho. O <strong>Homem-hora</strong> caiu em desuso porque é impreciso e ignora a complexidade técnica.</p>
+  <div class="attention">
+    <strong>Story Points (Pontos de História):</strong> É uma medida relativa de esforço, complexidade, risco e tempo. Usa a escala de <strong>Fibonacci</strong>: 1, 2, 3, 5, 8, 13, 21. Quanto maior o número, mais difícil é a tarefa. O time calcula sua "Velocidade" baseada em quantos Story Points consegue entregar por Sprint.
+  </div>
+  <p><strong>Backlog:</strong> É a lista de tudo que precisa ser feito. O <em>Backlog Geral</em> contém todos os requisitos, enquanto o <em>Backlog da Sprint</em> contém apenas o que foi selecionado para o ciclo atual. Algumas empresas também usam Backlogs específicos (como filas de deploy ou QA).</p>
+</section>
+
+<section class="section">
+  <h2>5. Passo a passo de aprendizagem</h2>
+  <div class="checklist">
+    <label class="checkitem" data-lesson="1"><input type="checkbox"><span><strong>Entenda o Manifesto Ágil</strong><br>Saiba diferenciar a mentalidade ágil dos modelos tradicionais.</span></label>
+    <label class="checkitem" data-lesson="2"><input type="checkbox"><span><strong>Domine o Scrum</strong><br>Memorize os papéis (PO, SM, Dev) e o fluxo da Sprint.</span></label>
+    <label class="checkitem" data-lesson="3"><input type="checkbox"><span><strong>Diferencie práticas</strong><br>Saiba o foco do XP, Kanban, TDD e FDD.</span></label>
+    <label class="checkitem" data-lesson="4"><input type="checkbox"><span><strong>Estime com Story Points</strong><br>Compreenda a escala de Fibonacci e por que não usamos mais horas fixas.</span></label>
+  </div>
+</section>
+
+<section class="section challenge">
+  <h2>Desafio prático</h2>
+  <p>Imagine que você é o Product Owner de um app de delivery. Crie um <strong>Product Backlog</strong> com 4 funcionalidades. Atribua <strong>Story Points</strong> (1, 2, 3, 5) a cada uma e defina o que cabe em uma <strong>Sprint</strong> de 2 semanas cuja capacidade do time é de 10 pontos.</p>
+</section>
+
+<section class="section" data-quiz aria-labelledby="quiz-modulo-6-titulo">
+  <h2 id="quiz-modulo-6-titulo">Quiz do Módulo 6</h2>
+  <p>Responda às 10 questões e confira seu resultado ao final.</p>
+
+  <div data-question data-answer="B">
+    <h3>1. Qual é um dos pilares do Manifesto Ágil?</h3>
+    <button class="btn" type="button" data-option="A">A) Documentação extensa e detalhada acima de tudo.</button>
+    <button class="btn" type="button" data-option="B">B) Indivíduos e interações mais que processos e ferramentas.</button>
+    <button class="btn" type="button" data-option="C">C) Seguir o plano inicial sem aceitar mudanças.</button>
+    <button class="btn" type="button" data-option="D">D) Negociação de contratos rígidos com o cliente.</button>
+  </div>
+
+  <div data-question data-answer="C">
+    <h3>2. No Scrum, qual é a função do Product Owner?</h3>
+    <button class="btn" type="button" data-option="A">A) Codificar as funcionalidades mais complexas.</button>
+    <button class="btn" type="button" data-option="B">B) Remover impedimentos da equipe.</button>
+    <button class="btn" type="button" data-option="C">C) Definir e priorizar o Product Backlog para maximizar o valor.</button>
+    <button class="btn" type="button" data-option="D">D) Garantir que a equipe faça horas extras.</button>
+  </div>
+
+  <div data-question data-answer="A">
+    <h3>3. O que é uma Sprint?</h3>
+    <button class="btn" type="button" data-option="A">A) Um ciclo curto de tempo (ex: 2 semanas) onde o time cria um incremento de software.</button>
+    <button class="btn" type="button" data-option="B">B) A reunião diária de 15 minutos.</button>
+    <button class="btn" type="button" data-option="C">C) O documento final de entrega do projeto.</button>
+    <button class="btn" type="button" data-option="D">D) A lista de desejos do cliente.</button>
+  </div>
+
+  <div data-question data-answer="D">
+    <h3>4. A prática de escrever o teste ANTES de escrever o código é a base de qual método?</h3>
+    <button class="btn" type="button" data-option="A">A) Cascata.</button>
+    <button class="btn" type="button" data-option="B">B) Kanban.</button>
+    <button class="btn" type="button" data-option="C">C) FDD.</button>
+    <button class="btn" type="button" data-option="D">D) TDD (Test-Driven Development).</button>
+  </div>
+
+  <div data-question data-answer="B">
+    <h3>5. Por que o uso de "Homem-hora" caiu em desuso nas metodologias ágeis?</h3>
+    <button class="btn" type="button" data-option="A">A) Porque a lei proíbe cobrar por hora.</button>
+    <button class="btn" type="button" data-option="B">B) Porque é impreciso; ignora a complexidade e o risco da tarefa, focando apenas no tempo.</button>
+    <button class="btn" type="button" data-option="C">C) Porque os clientes preferem pagar mensalmente.</button>
+    <button class="btn" type="button" data-option="D">D) Porque o Scrum proíbe o uso de relógios.</button>
+  </div>
+
+  <div data-question data-answer="C">
+    <h3>6. Qual escala é comumente usada para definir Story Points?</h3>
+    <button class="btn" type="button" data-option="A">A) Escala de 1 a 10.</button>
+    <button class="btn" type="button" data-option="B">B) Escala de 0 a 100.</button>
+    <button class="btn" type="button" data-option="C">C) Sequência de Fibonacci (1, 2, 3, 5, 8, 13...).</button>
+    <button class="btn" type="button" data-option="D">D) Números romanos.</button>
+  </div>
+
+  <div data-question data-answer="A">
+    <h3>7. Qual método ágil foca no fluxo contínuo de trabalho e na limitação do Trabalho em Progresso (WIP)?</h3>
+    <button class="btn" type="button" data-option="A">A) Kanban.</button>
+    <button class="btn" type="button" data-option="B">B) Scrum.</button>
+    <button class="btn" type="button" data-option="C">C) Cascata.</button>
+    <button class="btn" type="button" data-option="D">D) RUP.</button>
+  </div>
+
+  <div data-question data-answer="D">
+    <h3>8. Qual ferramenta é amplamente utilizada para gerenciar o Backlog e as Sprints do Scrum?</h3>
+    <button class="btn" type="button" data-option="A">A) IntelliJ.</button>
+    <button class="btn" type="button" data-option="B">B) Figma.</button>
+    <button class="btn" type="button" data-option="C">C) Playwright.</button>
+    <button class="btn" type="button" data-option="D">D) Jira.</button>
+  </div>
+
+  <div data-question data-answer="B">
+    <h3>9. O que é o "Daily Scrum" (reunião diária)?</h3>
+    <button class="btn" type="button" data-option="A">A) Uma reunião para apresentar o software ao cliente.</button>
+    <button class="btn" type="button" data-option="B">B) Uma reunião rápida de até 15 minutos para alinhar o que foi feito e o que será feito.</button>
+    <button class="btn" type="button" data-option="C">C) O momento de calcular os Story Points.</button>
+    <button class="btn" type="button" data-option="D">D) A entrega do código para produção.</button>
+  </div>
+
+  <div data-question data-answer="C">
+    <h3>10. O que caracteriza o método XP (Extreme Programming)?</h3>
+    <button class="btn" type="button" data-option="A">A) Não utilizar testes automatizados.</button>
+    <button class="btn" type="button" data-option="B">B) Focar apenas na documentação.</button>
+    <button class="btn" type="button" data-option="C">C) Forte foco em qualidade técnica, como Programação em Pares (Pair Programming) e Integração Contínua.</button>
+    <button class="btn" type="button" data-option="D">D) Utilizar o modelo espiral para evolução.</button>
+  </div>
+
+  <p>
+    <button class="btn primary" type="button" data-quiz-submit>Corrigir quiz</button>
+    <button class="btn" type="button" data-quiz-reset>Refazer quiz</button>
+  </p>
+  <p data-quiz-result role="status" aria-live="polite"></p>
+</section>
+
+    <div class="module-footer">
+      <a class="btn" href="../index.html">← Voltar ao início</a>
+      <a class="btn primary" href="modulo-7.html">Próximo: Ferramentas e Prototipagem →</a>
+    </div>
+  </main>
+</div>
+<script src="../js/progress.js"></script>
+<script src="../js/quiz.js"></script>
+</body>
+</html>

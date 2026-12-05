@@ -3,7 +3,7 @@
 
   const STORAGE_KEY = "curso-engenharia-software-progress-v3";
   const LEGACY_KEYS = ["curso-engenharia-software-progress-v2"];
-  const MODULE_COUNT = 5;
+  const MODULE_COUNT = 11;
 
   function createDefaultProgress() {
     const modules = {};

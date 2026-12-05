@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aprenda a garantir a qualidade do software através de Verificação e Validação, Testes Unitários, Integração, Smoke, Regressão, Alfa/Beta e automação.">
+  <meta name="theme-color" content="#1769aa">
+  <title>Qualidade e Estratégias de Teste | Engenharia de Software</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="module-page">
+  <main class="module-shell" data-module="8">
+    <div class="module-nav" aria-label="Navegação do curso">
+      <a href="../index.html">← Início do curso</a>
+    </div>
+    <header class="module-header">
+      <div class="eyebrow">Módulo 8 de 11</div>
+      <h1>Qualidade e Estratégias de Teste</h1>
+      <p class="module-lead">Testar não é apenas provar que o código funciona, mas descobrir o mais cedo possível onde ele pode falhar. Aprenda as estratégias para garantir a qualidade do software.</p>
+      <div class="module-meta">
+        <span class="pill">🎯 Garantir a confiabilidade do sistema</span>
+        <span class="pill" data-module-status>Em andamento</span>
+      </div>
+      <div class="progress-panel" aria-label="Progresso do módulo">
+        <div class="progress-row"><span>Progresso</span><strong data-progress-percent>0%</strong></div>
+        <div class="progress-track"><span class="progress-fill" data-progress-fill></span></div>
+      </div>
+    </header>
+
+<section class="section">
+  <h2>1. Verificação vs. Validação</h2>
+  <p>Esses dois conceitos são a base da qualidade. Eles respondem a perguntas diferentes e são feitos por pessoas diferentes:</p>
+  <div class="step-grid">
+    <div class="step">
+      <strong>Verificação (Verification)</strong>
+      <span>"Estamos construindo o produto <b>corretamente</b>?"<br>Foco nos engenheiros. Checa se o código segue a documentação, a arquitetura e os padrões técnicos (ex: análise de código, testes unitários).</span>
+    </div>
+    <div class="step">
+      <strong>Validação (Validation)</strong>
+      <span>"Estamos construindo o produto <b>certo</b>?"<br>Foco no cliente. Checa se o software realmente resolve o problema do usuário e atende aos requisitos de negócio.</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>2. A Pirâmide de Testes (Níveis)</h2>
+  <p>Os testes são executados em diferentes níveis de profundidade. A ideia é ter muitos testes rápidos na base e menos testes lentos no topo.</p>
+  
+  <div class="diagram" role="img" aria-label="Pirâmide de Testes de Software">
+    <svg viewBox="0 0 800 350" xmlns="http://www.w3.org/2000/svg">
+      <!-- Base -->
+      <polygon points="100,300 700,300 600,220 200,220" fill="#eef7fd" stroke="#2180c4" stroke-width="2"/>
+      <text x="400" y="265" text-anchor="middle" font-size="20" font-weight="700" fill="#124a78">Testes Unitários</text>
+      <text x="400" y="290" text-anchor="middle" font-size="14" fill="#536978">(Funções, classes - Rápidos, baratos e muitos)</text>
+      
+      <!-- Meio -->
+      <polygon points="200,220 600,220 500,130 300,130" fill="#f3fbf7" stroke="#45a66d" stroke-width="2"/>
+      <text x="400" y="170" text-anchor="middle" font-size="18" font-weight="700" fill="#16734a">Testes de Integração</text>
+      <text x="400" y="195" text-anchor="middle" font-size="14" fill="#536978">(APIs, Banco de dados - Média velocidade)</text>
+
+      <!-- Topo -->
+      <polygon points="300,130 500,130 400,40" fill="#fffaf0" stroke="#d6a229" stroke-width="2"/>
+      <text x="400" y="85" text-anchor="middle" font-size="16" font-weight="700" fill="#8a6400">E2E / UI</text>
+      <text x="400" y="110" text-anchor="middle" font-size="12" fill="#536978">(Fluxo do usuário)</text>
+    </svg>
+  </div>
+
+  <div class="step-grid">
+    <div class="step"><strong>Teste Unitário</strong><span>Testa a menor parte do código (uma função). Ex: <em>JUnit</em> (Java).</span></div>
+    <div class="step"><strong>Teste de Integração</strong><span>Garante que diferentes módulos ou o banco de dados conversam corretamente.</span></div>
+    <div class="step"><strong>Ponta a Ponta (E2E)</strong><span>Simula o usuário real navegando pelo sistema. Ex: <em>Playwright, Selenium</em>.</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>3. Tipos de Teste (Estratégias)</h2>
+  <p>Dependendo do objetivo, aplicamos diferentes "rótulos" aos testes:</p>
+  <ul>
+    <li><strong>Smoke Test:</strong> Um teste rápido e superficial para verificar se as funções mais básicas funcionam (se o software "pega fogo" logo de cara).</li>
+    <li><strong>Teste de Regressão:</strong> "Mexeu aqui, quebrou ali?". Garante que uma nova funcionalidade não destruiu o que já funcionava.</li>
+    <li><strong>Teste Alfa:</strong> Feito internamente por uma equipe pequena (devs, QA) antes do lançamento.</li>
+    <li><strong>Teste Beta:</strong> Liberado para um grupo grande de usuários reais testarem em ambiente controlado (muito usado em softwares comerciais).</li>
+    <li><strong>Teste de Carga / Performance:</strong> Testa o sistema sob estresse (ex: milhares de acessos simultâneos). Ferramenta: <em>K6</em>.</li>
+    <li><strong>Teste de Segurança:</strong> Tenta invadir o sistema, burlar logins e acessar dados sem permissão.</li>
+    <li><strong>Teste de Aceitação:</strong> O cliente valida se o software está pronto para uso.</li>
+  </ul>
+</section>
+
+<section class="section">
+  <h2>4. TDD e Ferramentas de Automação</h2>
+  <p>O <strong>TDD (Test-Driven Development)</strong> inverte a lógica: você escreve o teste <em>antes</em> do código. O ciclo é: Red (teste falha) → Green (código passa no teste) → Refactor (melhora o código).</p>
+  <div class="attention">
+    <strong>Ferramentas Essenciais:</strong>
+    <ul>
+      <li><strong>JUnit:</strong> Testes unitários em Java.</li>
+      <li><strong>Mockito:</strong> Criação de <em>Mocks</em> (objetos falsos que simulam dependências, como um banco de dados, para isolar o teste).</li>
+      <li><strong>Postman:</strong> Teste manual e automatizado de APIs (endpoints).</li>
+      <li><strong>Playwright / Selenium:</strong> Automação de navegadores para testes E2E (Ponta a Ponta).</li>
+      <li><strong>K6 / JMeter:</strong> Testes de carga e performance.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <h2>5. Passo a passo de aprendizagem</h2>
+  <div class="checklist">
+    <label class="checkitem" data-lesson="1"><input type="checkbox"><span><strong>Entenda V&V</strong><br>Diferencie a visão técnica (Verificação) da visão de negócio (Validação).</span></label>
+    <label class="checkitem" data-lesson="2"><input type="checkbox"><span><strong>Memorize os níveis</strong><br>Saiba a diferença entre teste Unitário, Integração e E2E.</span></label>
+    <label class="checkitem" data-lesson="3"><input type="checkbox"><span><strong>Diferencie estratégias</strong><br>Entenda quando aplicar Teste Smoke, Regressão ou Carga.</span></label>
+    <label class="checkitem" data-lesson="4"><input type="checkbox"><span><strong>Conheça as ferramentas</strong><br>Associe JUnit, Playwright, Postman e K6 aos seus devidos propósitos.</span></label>
+  </div>
+</section>
+
+<section class="section challenge">
+  <h2>Desafio prático</h2>
+  <p>Volte ao sistema da loja. Descreva um cenário de <strong>Happy Path</strong> (fluxo ideal) e um de <strong>Falha de Segurança</strong> (tentar acessar o painel de admin sem estar logado). Para o Happy Path, diga se você usaria um teste <strong>Unitário</strong> ou <strong>E2E</strong> e justifique.</p>
+</section>
+
+<section class="section" data-quiz aria-labelledby="quiz-modulo-8-titulo">
+  <h2 id="quiz-modulo-8-titulo">Quiz do Módulo 8</h2>
+  <p>Responda às 10 questões sobre qualidade e testes de software.</p>
+
+  <div data-question data-answer="B">
+    <h3>1. Qual é a pergunta central da etapa de <strong>Validação</strong> no software?</h3>
+    <button class="btn" type="button" data-option="A">A) Estamos construindo o produto corretamente?</button>
+    <button class="btn" type="button" data-option="B">B) Estamos construindo o produto certo?</button>
+    <button class="btn" type="button" data-option="C">C) O código está seguindo os padrões de formatação?</button>
+    <button class="btn" type="button" data-option="D">D) O servidor está configurado corretamente?</button>
+  </div>
+
+  <div data-question data-answer="C">
+    <h3>2. Qual teste foca em verificar a menor parte do código, como uma única função?</h3>
+    <button class="btn" type="button" data-option="A">A) Teste de Integração.</button>
+    <button class="btn" type="button" data-option="B">B) Teste de Regressão.</button>
+    <button class="btn" type="button" data-option="C">C) Teste Unitário.</button>
+    <button class="btn" type="button" data-option="D">D) Teste Ponta a Ponta (E2E).</button>
+  </div>
+
+  <div data-question data-answer="A">
+    <h3>3. Um desenvolvedor fez uma alteração no login e precisa garantir que a tela de "Carrinho de Compras" (que já funcionava) não foi afetada. Que teste ele deve rodar?</h3>
+    <button class="btn" type="button" data-option="A">A) Teste de Regressão.</button>
+    <button class="btn" type="button" data-option="B">B) Teste de Carga.</button>
+    <button class="btn" type="button" data-option="C">C) Teste Alfa.</button>
+    <button class="btn" type="button" data-option="D">D) Teste de Fumaça (Smoke).</button>
+  </div>
+
+  <div data-question data-answer="D">
+    <h3>4. O que caracteriza um teste do tipo "Smoke" (Teste de Fumaça)?</h3>
+    <button class="btn" type="button" data-option="A">A) É um teste feito apenas por usuários externos.</button>
+    <button class="btn" type="button" data-option="B">B) Testa o sistema com milhares de acessos simultâneos.</button>
+    <button class="btn" type="button" data-option="C">C) Verifica vulnerabilidades de segurança.</button>
+    <button class="btn" type="button" data-option="D">D) É um teste rápido e superficial para checar se as funções básicas do sistema ligam (não "pegam fogo").</button>
+  </div>
+
+  <div data-question data-answer="B">
+    <h3>5. A empresa libera o software para um grupo grande e real de usuários (fora da empresa) usarem e reportarem erros antes do lançamento oficial. Esse é o teste:</h3>
+    <button class="btn" type="button" data-option="A">A) Alfa.</button>
+    <button class="btn" type="button" data-option="B">B) Beta.</button>
+    <button class="btn" type="button" data-option="C">C) Unitário.</button>
+    <button class="btn" type="button" data-option="D">D) De Aceitação.</button>
+  </div>
+
+  <div data-question data-answer="C">
+    <h3>6. Qual ferramenta é amplamente utilizada para automação de testes de interface (Ponta a Ponta / navegadores)?</h3>
+    <button class="btn" type="button" data-option="A">A) JUnit.</button>
+    <button class="btn" type="button" data-option="B">B) Mockito.</button>
+    <button class="btn" type="button" data-option="C">C) Playwright (ou Selenium).</button>
+    <button class="btn" type="button" data-option="D">D) Jira.</button>
+  </div>
+
+  <div data-question data-answer="A">
+    <h3>7. Como funciona a prática do TDD (Test-Driven Development)?</h3>
+    <button class="btn" type="button" data-option="A">A) O desenvolvedor escreve o teste automatizado antes de escrever o código funcional.</button>
+    <button class="btn" type="button" data-option="B">B) O desenvolvedor escreve todo o sistema e só depois contrata alguém para testar.</button>
+    <button class="btn" type="button" data-option="C">C) O cliente que faz todos os testes manuais.</button>
+    <button class="btn" type="button" data-option="D">D) Os testes são ignorados para economizar tempo.</button>
+  </div>
+
+  <div data-question data-answer="D">
+    <h3>8. Qual ferramenta é usada para criar "Mocks", isolando o teste de dependências externas (como o banco de dados)?</h3>
+    <button class="btn" type="button" data-option="A">A) K6.</button>
+    <button class="btn" type="button" data-option="B">B) Postman.</button>
+    <button class="btn" type="button" data-option="C">C) Playwright.</button>
+    <button class="btn" type="button" data-option="D">D) Mockito.</button>
+  </div>
+
+  <div data-question data-answer="B">
+    <h3>9. O K6 (ou JMeter) é uma ferramenta utilizada para qual tipo de teste?</h3>
+    <button class="btn" type="button" data-option="A">A) Teste Unitário.</button>
+    <button class="btn" type="button" data-option="B">B) Teste de Carga e Performance (estresse).</button>
+    <button class="btn" type="button" data-option="C">C) Teste de Prototipagem de Tela.</button>
+    <button class="btn" type="button" data-option="D">D) Teste de Interface Visual.</button>
+  </div>
+
+  <div data-question data-answer="C">
+    <h3>10. Testar se um usuário não logado consegue acessar a página de administração é um exemplo de:</h3>
+    <button class="btn" type="button" data-option="A">A) Teste de Regressão.</button>
+    <button class="btn" type="button" data-option="B">B) Teste de Desempenho.</button>
+    <button class="btn" type="button" data-option="C">C) Teste de Segurança.</button>
+    <button class="btn" type="button" data-option="D">D) Teste Beta.</button>
+  </div>
+
+  <p>
+    <button class="btn primary" type="button" data-quiz-submit>Corrigir quiz</button>
+    <button class="btn" type="button" data-quiz-reset>Refazer quiz</button>
+  </p>
+  <p data-quiz-result role="status" aria-live="polite"></p>
+</section>
+
+    <div class="module-footer">
+      <a class="btn" href="../index.html">← Voltar ao início</a>
+      <a class="btn primary" href="modulo-9.html">Próximo: DevOps e Nuvem →</a>
+    </div>
+  </main>
+</div>
+<script src="../js/progress.js"></script>
+<script src="../js/quiz.js"></script>
+</body>
+</html>
