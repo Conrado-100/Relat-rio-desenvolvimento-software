@@ -3,23 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Entenda os modelos de nuvem (IaaS, PaaS, SaaS), o processo de Deploy, CI/CD, GitHub Actions e como reagir a incidentes com Hotfix, Rollback e Killswitch.">
+  <meta name="description" content="Aprenda a projetar a arquitetura de um software, modelar o banco de dados e criar interfaces. Entenda também o funcionamento do Modelo Espiral de desenvolvimento.">
   <meta name="theme-color" content="#1769aa">
-  <title>DevOps, Nuvem e Operações | Engenharia de Software</title>
+  <title>Arquitetura e Projeto | Engenharia de Software</title>
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 <div class="module-page">
-  <main class="module-shell" data-module="9">
+  <main class="module-shell" data-module="10">
     <div class="module-nav" aria-label="Navegação do curso">
       <a href="../index.html">← Início do curso</a>
     </div>
     <header class="module-header">
-      <div class="eyebrow">Módulo 9 de 11</div>
-      <h1>DevOps, Nuvem e Operações</h1>
-      <p class="module-lead">O software precisa ir para o ar. Aprenda como as equipes modernas usam a nuvem, automatizam a entrega (Deploy) e protegem o sistema contra falhas graves em produção.</p>
+      <div class="eyebrow">Módulo 10 de 11</div>
+      <h1>Arquitetura e Projeto de Software</h1>
+      <p class="module-lead">Antes de sair digitando código, é preciso desenhar a planta da casa. Entenda como projetar a arquitetura, o banco de dados e a interface, e como o Modelo Espiral gerencia riscos.</p>
       <div class="module-meta">
-        <span class="pill">🎯 Entregar software de forma segura e contínua</span>
+        <span class="pill">🎯 Projetar antes de construir</span>
         <span class="pill" data-module-status>Em andamento</span>
       </div>
       <div class="progress-panel" aria-label="Progresso do módulo">
@@ -29,149 +29,150 @@
     </header>
 
 <section class="section">
-  <h2>1. Computação em Nuvem (Cloud)</h2>
-  <p>Hoje, quase não se compra servidores físicos. Alugamos infraestrutura na nuvem. Existem três modelos principais de serviço:</p>
+  <h2>1. O que é Projeto (Design) de Software?</h2>
+  <p>O projeto é a ponte entre os requisitos (o que o cliente quer) e a implementação (o código). É aqui que definimos a estrutura interna. Os slides dividem o projeto em três grandes saídas:</p>
   <div class="step-grid">
     <div class="step">
-      <strong>IaaS (Infraestrutura)</strong>
-      <span>Você aluga a "máquina crua" (servidores, rede, armazenamento) e instala o que quiser. Ex: AWS EC2, Google Compute Engine.</span>
+      <strong>Arquitetura de Software</strong>
+      <span>Como o sistema é dividido em grandes partes (ex: separar o front-end do back-end, ou dividir em microsserviços).</span>
     </div>
     <div class="step">
-      <strong>PaaS (Plataforma)</strong>
-      <span>Você só se preocupa em colocar o seu código lá; a plataforma cuida do sistema operacional e da rede. Ex: Heroku, Google App Engine.</span>
+      <strong>Projeto de Banco de Dados</strong>
+      <span>Como os dados serão guardados (tabelas, relacionamentos, chaves primárias e estrangeiras).</span>
     </div>
     <div class="step">
-      <strong>SaaS (Software)</strong>
-      <span>O software pronto para o usuário final. Você não gerencia nada, só usa. Ex: Gmail, Microsoft 365, Salesforce.</span>
+      <strong>Projeto de Interface (GUI)</strong>
+      <span>Como as telas serão estruturadas e como o usuário vai interagir com o sistema.</span>
     </div>
   </div>
 </section>
 
 <section class="section">
-  <h2>2. Deploy e Integração Contínua (CI/CD)</h2>
-  <p><strong>Deploy</strong> é o ato de mover o código do ambiente de desenvolvimento para o ambiente de produção (onde o cliente acessa). Ambientes comuns são: <em>Dev</em> (desenvolvimento), <em>Homologação/QA</em> (testes) e <em>Prod</em> (produção).</p>
-  <p>Para não fazer isso manualmente (e arriscado), usamos <strong>CI/CD</strong> (Integração Contínua e Entrega Contínua). Isso é feito através de <strong>Pipelines</strong> (linhas de montagem).</p>
+  <h2>2. O Modelo Espiral</h2>
+  <p>O <strong>Modelo Espiral</strong> (ou Modelo de Desenvolvimento e Evolução Espiral) é um modelo de processo que combina o desenvolvimento incremental com a análise de riscos. Ele é muito usado em projetos grandes, complexos e de alto risco.</p>
+  
+  <div class="definition">
+    <strong>Como funciona a Espiral?</strong>
+    <p>O projeto é dividido em ciclos (voltas na espiral). Cada volta é dividida em 4 quadrantes:</p>
+    <ol>
+      <li><strong>Definir Objetivos:</strong> O que queremos alcançar nesta fase?</li>
+      <li><strong>Análise de Risco:</strong> Quais são os perigos técnicos ou de negócio? (Aqui é o diferencial do modelo).</li>
+      <li><strong>Desenvolvimento e Validação:</strong> Construir e testar o software.</li>
+      <li><strong>Planejamento da Próxima Fase:</strong> Avaliar o resultado e planejar a próxima volta.</li>
+    </ol>
+  </div>
+  <p>Diferente do Cascata (que é linear), o Espiral permite que o time adapte o projeto conforme os riscos são descobertos, entregando protótipos funcionais a cada volta.</p>
+</section>
+
+<section class="section">
+  <h2>3. Entradas e Saídas do Projeto</h2>
+  <p>Para projetar o software, a equipe precisa de informações de entrada (Requisitos, Descrição dos Dados, Informações sobre a Plataforma). Após as atividades de projeto, temos as saídas que guiarão os programadores:</p>
   <div class="attention">
-    <strong>GitHub Actions:</strong> É a ferramenta do GitHub que automatiza esses pipelines. Quando você envia o código, o Actions pode rodar os testes automaticamente e, se tudo passar, fazer o Deploy para a nuvem.
-  </div>
-</section>
-
-<section class="section">
-  <h2>3. Operações e Resposta a Incidentes</h2>
-  <p>Quando o software está no ar, coisas ruins podem acontecer (bugs, ataques, falhas de servidor). Um bom engenheiro precisa saber os conceitos de contenção:</p>
-  <div class="step-grid">
-    <div class="step">
-      <strong>Hotfix</strong>
-      <span>Uma correção urgente e rápida aplicada diretamente em produção para resolver um erro grave do sistema, sem esperar o ciclo normal de desenvolvimento.</span>
-    </div>
-    <div class="step">
-      <strong>Rollback</strong>
-      <span>"Desfazer". Se um Deploy novo quebrou o sistema, o time faz o Rollback, voltando para a versão anterior que estava estável.</span>
-    </div>
-    <div class="step">
-      <strong>Killswitch</strong>
-      <span>Um "botão de pânico". Uma chave (feature flag) que permite desligar uma funcionalidade específica em tempo real se ela começar a causar problemas, sem precisar derrubar o sistema inteiro.</span>
-    </div>
+    <ul>
+      <li><strong>Especificação da Interface:</strong> O guia visual das telas.</li>
+      <li><strong>Esquema de Banco de Dados:</strong> O diagrama das tabelas.</li>
+      <li><strong>Arquitetura do Sistema:</strong> O diagrama dos componentes e como eles conversam.</li>
+      <li><strong>Descrição dos Componentes:</strong> O que cada classe/módulo deve fazer.</li>
+    </ul>
   </div>
 </section>
 
 <section class="section">
   <h2>4. Passo a passo de aprendizagem</h2>
   <div class="checklist">
-    <label class="checkitem" data-lesson="1"><input type="checkbox"><span><strong>Diferencie a Nuvem</strong><br>Saiba quando usar IaaS, PaaS ou SaaS.</span></label>
-    <label class="checkitem" data-lesson="2"><input type="checkbox"><span><strong>Entenda o Deploy</strong><br>Compreenda a diferença entre os ambientes (Dev, QA, Prod).</span></label>
-    <label class="checkitem" data-lesson="3"><input type="checkbox"><span><strong>Automatize</strong><br>Saiba o papel do GitHub Actions (CI/CD) na esteira de entrega.</span></label>
-    <label class="checkitem" data-lesson="4"><input type="checkbox"><span><strong>Contenha Desastres</strong><br>Memorize o uso de Hotfix, Rollback e Killswitch.</span></label>
+    <label class="checkitem" data-lesson="1"><input type="checkbox"><span><strong>Entenda o Projeto</strong><br>Diferencie o que é arquitetura, banco de dados e interface.</span></label>
+    <label class="checkitem" data-lesson="2"><input type="checkbox"><span><strong>Domine o Modelo Espiral</strong><br>Memorize os 4 quadrantes e entenda por que ele foca em riscos.</span></label>
+    <label class="checkitem" data-lesson="3"><input type="checkbox"><span><strong>Identifique Entradas e Saídas</strong><br>Saiba o que a equipe precisa receber e o que ela deve entregar na fase de projeto.</span></label>
   </div>
 </section>
 
 <section class="section challenge">
   <h2>Desafio prático</h2>
-  <p>Você acabou de subir a versão 2.0 do sistema da loja. Cinco minutos depois, os clientes relatam que a tela de pagamento está gerando erro. Qual é a sua <strong>primeira ação imediata</strong> (entre Rollback e Killswitch)? Justifique sua escolha pensando na experiência do usuário.</p>
+  <p>Imagine que você vai desenvolver um sistema bancário (alto risco de segurança). Explique em um parágrafo por que o <strong>Modelo Espiral</strong> seria mais adequado do que o Modelo Cascata para este projeto. Em seguida, desenhe um esboço simples (em papel ou software) de como seria a <strong>Arquitetura</strong> desse sistema (ex: App Mobile → API → Banco de Dados).</p>
 </section>
 
-<section class="section" data-quiz aria-labelledby="quiz-modulo-9-titulo">
-  <h2 id="quiz-modulo-9-titulo">Quiz do Módulo 9</h2>
-  <p>Responda às 10 questões sobre DevOps e Operações.</p>
-
-  <div data-question data-answer="B">
-    <h3>1. Qual modelo de nuvem entrega o software pronto para o usuário final (ex: Gmail, Netflix)?</h3>
-    <button class="btn" type="button" data-option="A">A) IaaS.</button>
-    <button class="btn" type="button" data-option="B">B) SaaS.</button>
-    <button class="btn" type="button" data-option="C">C) PaaS.</button>
-    <button class="btn" type="button" data-option="D">D) On-Premise.</button>
-  </div>
-
-  <div data-question data-answer="A">
-    <h3>2. O que é o Deploy?</h3>
-    <button class="btn" type="button" data-option="A">A) O processo de implantar e publicar uma nova versão do software em um ambiente (geralmente produção).</button>
-    <button class="btn" type="button" data-option="B">B) A etapa de escrever os requisitos.</button>
-    <button class="btn" type="button" data-option="C">C) A reunião diária do Scrum.</button>
-    <button class="btn" type="button" data-option="D">D) A compra de um servidor físico.</button>
-  </div>
+<section class="section" data-quiz aria-labelledby="quiz-modulo-10-titulo">
+  <h2 id="quiz-modulo-10-titulo">Quiz do Módulo 10</h2>
+  <p>Responda às 10 questões sobre arquitetura, projeto e modelos de processo.</p>
 
   <div data-question data-answer="C">
-    <h3>3. O que é um Hotfix?</h3>
-    <button class="btn" type="button" data-option="A">A) Uma nova funcionalidade adicionada ao sistema.</button>
-    <button class="btn" type="button" data-option="B">B) Um ambiente de desenvolvimento.</button>
-    <button class="btn" type="button" data-option="C">C) Uma correção urgente aplicada diretamente em produção para resolver um erro grave.</button>
-    <button class="btn" type="button" data-option="D">D) Um tipo de teste de carga.</button>
+    <h3>1. Qual é a principal característica que diferencia o Modelo Espiral dos outros modelos?</h3>
+    <button class="btn" type="button" data-option="A">A) Ser 100% linear e não aceitar mudanças.</button>
+    <button class="btn" type="button" data-option="B">B) Não exigir planejamento de banco de dados.</button>
+    <button class="btn" type="button" data-option="C">C) A forte ênfase na análise de riscos em cada ciclo (volta) da espiral.</button>
+    <button class="btn" type="button" data-option="D">D) Ser usado exclusivamente para projetos de sites simples.</button>
   </div>
 
   <div data-question data-answer="B">
-    <h3>4. Se uma atualização nova quebrou o sistema em produção, qual ação deve ser tomada para restaurar a estabilidade rapidamente?</h3>
-    <button class="btn" type="button" data-option="A">A) Fazer um novo Deploy imediatamente.</button>
-    <button class="btn" type="button" data-option="B">B) Realizar um Rollback (voltar para a versão anterior).</button>
-    <button class="btn" type="button" data-option="C">C) Desligar o servidor.</button>
-    <button class="btn" type="button" data-option="D">D) Rodar um teste unitário.</button>
+    <h3>2. Na fase de Projeto (Design) de Software, o que define a "Arquitetura"?</h3>
+    <button class="btn" type="button" data-option="A">A) Apenas as cores e botões da tela.</button>
+    <button class="btn" type="button" data-option="B">B) A estrutura geral do sistema, dividindo-o em grandes componentes e como eles se comunicam.</button>
+    <button class="btn" type="button" data-option="C">C) A contratação da equipe de desenvolvimento.</button>
+    <button class="btn" type="button" data-option="D">D) O orçamento financeiro do projeto.</button>
   </div>
 
   <div data-question data-answer="D">
-    <h3>5. O que é o Killswitch (ou Feature Flag)?</h3>
-    <button class="btn" type="button" data-option="A">A) A pessoa responsável por demitir a equipe.</button>
-    <button class="btn" type="button" data-option="B">B) A ação de apagar o banco de dados.</button>
-    <button class="btn" type="button" data-option="C">C) A finalização do projeto.</button>
-    <button class="btn" type="button" data-option="D">D) Um mecanismo para desligar ou esconder uma funcionalidade em tempo real sem precisar derrubar o sistema inteiro.</button>
+    <h3>3. Quais são os quatro quadrantes de um ciclo do Modelo Espiral?</h3>
+    <button class="btn" type="button" data-option="A">A) Planejamento, Execução, Teste, Deploy.</button>
+    <button class="btn" type="button" data-option="B">B) Especificação, Desenvolvimento, Validação, Evolução.</button>
+    <button class="btn" type="button" data-option="C">C) Análise, Código, Teste, Manutenção.</button>
+    <button class="btn" type="button" data-option="D">D) Objetivos, Análise de Risco, Desenvolvimento/Validação, Planejamento.</button>
   </div>
 
   <div data-question data-answer="A">
-    <h3>6. O GitHub Actions é uma ferramenta usada para:</h3>
-    <button class="btn" type="button" data-option="A">A) Automatizar pipelines de CI/CD (testes e deploy automáticos).</button>
-    <button class="btn" type="button" data-option="B">B) Criar protótipos de tela.</button>
-    <button class="btn" type="button" data-option="C">C) Armazenar imagens de design.</button>
-    <button class="btn" type="button" data-option="D">D) Gerenciar o banco de dados.</button>
-  </div>
-
-  <div data-question data-answer="C">
-    <h3>7. No modelo IaaS, qual é a responsabilidade do cliente?</h3>
-    <button class="btn" type="button" data-option="A">A) Apenas usar o software.</button>
-    <button class="btn" type="button" data-option="B">B) Apenas colocar o código na plataforma.</button>
-    <button class="btn" type="button" data-option="C">C) Gerenciar o sistema operacional, as atualizações e configurar a máquina virtual.</button>
-    <button class="btn" type="button" data-option="D">D) Nenhuma. A nuvem faz tudo.</button>
+    <h3>4. Qual das opções abaixo é uma SAÍDA esperada após a fase de Projeto de Software?</h3>
+    <button class="btn" type="button" data-option="A">A) Esquema de Banco de Dados (tabelas e relacionamentos).</button>
+    <button class="btn" type="button" data-option="B">B) O código-fonte final compilado.</button>
+    <button class="btn" type="button" data-option="C">C) O manual do usuário final.</button>
+    <button class="btn" type="button" data-option="D">D) O contrato assinado com o cliente.</button>
   </div>
 
   <div data-question data-answer="B">
-    <h3>8. Qual ambiente é usado tipicamente para o cliente ou equipe de QA testar a versão antes de ir para o ar?</h3>
-    <button class="btn" type="button" data-option="A">A) Ambiente de Desenvolvimento (Dev).</button>
-    <button class="btn" type="button" data-option="B">B) Ambiente de Homologação/Staging (QA).</button>
-    <button class="btn" type="button" data-option="C">C) Ambiente de Produção (Prod).</button>
-    <button class="btn" type="button" data-option="D">D) Ambiente Local.</button>
+    <h3>5. O Modelo Espiral é mais recomendado para qual tipo de projeto?</h3>
+    <button class="btn" type="button" data-option="A">A) Projetos pequenos e com requisitos 100% estáveis.</button>
+    <button class="btn" type="button" data-option="B">B) Projetos grandes, complexos e com alto nível de incerteza ou risco.</button>
+    <button class="btn" type="button" data-option="C">C) Apenas para jogos 2D.</button>
+    <button class="btn" type="button" data-option="D">D) Projetos que não precisam de testes.</button>
   </div>
 
-  <div data-question data-answer="D">
-    <h3>9. A sigla CI/CD significa, respectivamente:</h3>
-    <button class="btn" type="button" data-option="A">A) Código Interno / Código Dinâmico.</button>
-    <button class="btn" type="button" data-option="B">B) Controle de Interface / Controle de Dados.</button>
-    <button class="btn" type="button" data-option="C">C) Computação em Nuvem / Deploy Contínuo.</button>
-    <button class="btn" type="button" data-option="D">D) Integração Contínua / Entrega (ou Deploy) Contínua.</button>
+  <div data-question data-answer="C">
+    <h3>6. O que é o "Projeto de Banco de Dados"?</h3>
+    <button class="btn" type="button" data-option="A">A) A compra de um servidor físico.</button>
+    <button class="btn" type="button" data-option="B">B) A criação das telas do sistema.</button>
+    <button class="btn" type="button" data-option="C">C) A modelagem de como os dados serão armazenados (tabelas, campos e relações).</button>
+    <button class="btn" type="button" data-option="D">D) A linguagem de programação usada no back-end.</button>
   </div>
 
   <div data-question data-answer="A">
-    <h3>10. Quem é o responsável por fazer o código chegar até a nuvem e garantir que o sistema não caia?</h3>
-    <button class="btn" type="button" data-option="A">A) A cultura e as práticas de DevOps (união entre Desenvolvimento e Operações).</button>
-    <button class="btn" type="button" data-option="B">B) O Product Owner.</button>
-    <button class="btn" type="button" data-option="C">C) O cliente.</button>
-    <button class="btn" type="button" data-option="D">D) O Designer UI/UX.</button>
+    <h3>7. Qual informação é considerada uma ENTRADA para o projeto de software?</h3>
+    <button class="btn" type="button" data-option="A">A) Requisitos do software e descrição dos dados.</button>
+    <button class="btn" type="button" data-option="B">B) O código-fonte escrito pelos programadores.</button>
+    <button class="btn" type="button" data-option="C">C) O relatório de bugs preenchido pelo QA.</button>
+    <button class="btn" type="button" data-option="D">D) A versão final do software rodando em produção.</button>
+  </div>
+
+  <div data-question data-answer="D">
+    <h3>8. A Prototipagem (fazer telas antes de codificar) está diretamente ligada a qual saída do projeto?</h3>
+    <button class="btn" type="button" data-option="A">A) Esquema do Banco de Dados.</button>
+    <button class="btn" type="button" data-option="B">B) Arquitetura de Microsserviços.</button>
+    <button class="btn" type="button" data-option="C">C) Teste de Carga.</button>
+    <button class="btn" type="button" data-option="D">D) Especificação da Interface (GUI).</button>
+  </div>
+
+  <div data-question data-answer="B">
+    <h3>9. No Modelo Espiral, o que acontece na etapa de "Análise de Risco"?</h3>
+    <button class="btn" type="button" data-option="A">A) O código é enviado para produção.</button>
+    <button class="btn" type="button" data-option="B">B) A equipe avalia quais problemas técnicos ou de negócio podem dar errado e como evitá-los.</button>
+    <button class="btn" type="button" data-option="C">C) O cliente faz o pagamento do projeto.</button>
+    <button class="btn" type="button" data-option="D">D) As telas são desenhadas no Figma.</button>
+  </div>
+
+  <div data-question data-answer="C">
+    <h3>10. Qual é a principal vantagem de projetar a Arquitetura antes de codificar?</h3>
+    <button class="btn" type="button" data-option="A">A) O código fica mais bonito.</button>
+    <button class="btn" type="button" data-option="B">B) Dispensa a necessidade de testes.</button>
+    <button class="btn" type="button" data-option="C">C) Permite visualizar a estrutura e evitar erros graves que seriam caros para consertar depois.</button>
+    <button class="btn" type="button" data-option="D">D) O cliente não precisa mais dar feedback.</button>
   </div>
 
   <p>
@@ -183,7 +184,7 @@
 
     <div class="module-footer">
       <a class="btn" href="../index.html">← Voltar ao início</a>
-      <a class="btn primary" href="modulo-10.html">Próximo: Arquitetura e Projeto →</a>
+      <a class="btn primary" href="modulo-11.html">Próximo: Manutenção e Legado →</a>
     </div>
   </main>
 </div>
