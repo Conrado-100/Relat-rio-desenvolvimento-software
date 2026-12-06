@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Entenda o ciclo de vida da evolução de software, os custos de manutenção, as Leis de Lehman, a Engenharia Reversa, a Reengenharia e o Decommission de sistemas legados.">
+  <meta name="theme-color" content="#1769aa">
+  <title>Manutenção, Evolução e Legado | Engenharia de Software</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="module-page">
+  <main class="module-shell" data-module="11">
+    <div class="module-nav" aria-label="Navegação do curso">
+      <a href="../index.html">← Início do curso</a>
+    </div>
+    <header class="module-header">
+      <div class="eyebrow">Módulo 11 de 11</div>
+      <h1>Manutenção, Evolução e Legado</h1>
+      <p class="module-lead">A entrega do software não é o fim, é apenas o começo. Entenda como os sistemas envelhecem, por que a manutenção custa tão caro e como lidar com códigos antigos.</p>
+      <div class="module-meta">
+        <span class="pill">🎯 Gerenciar o ciclo de vida do sistema</span>
+        <span class="pill" data-module-status>Em andamento</span>
+      </div>
+      <div class="progress-panel" aria-label="Progresso do módulo">
+        <div class="progress-row"><span>Progresso</span><strong data-progress-percent>0%</strong></div>
+        <div class="progress-track"><span class="progress-fill" data-progress-fill></span></div>
+      </div>
+    </header>
+
+<section class="section">
+  <h2>1. A Evolução é Inevitável</h2>
+  <p>As empresas investem muito dinheiro em seus softwares e, para manter esse valor, precisam investir em atualizações. As mudanças ocorrem por novos requisitos, mudanças no negócio, correções de bugs (bugfixes), novas tecnologias ou necessidade de melhorar a segurança.</p>
+  <div class="attention">
+    <strong>Leis de Lehman:</strong> São princípios que descrevem o comportamento de sistemas em evolução. As duas principais dizem que:
+    <ol>
+      <li><strong>Mudança Contínua:</strong> Um programa precisa mudar, ou se tornará progressivamente menos útil no mundo real.</li>
+      <li><strong>Aumento da Complexidade:</strong> À medida que o software evolui e muda, sua estrutura tende a ficar mais complexa e bagunçada. É preciso investir recursos para mantê-lo organizado (refatoração).</li>
+    </ol>
+  </div>
+  <p>O ciclo de vida de um software maduro passa por: <em>Desenvolvimento inicial</em> → <em>Evolução</em> (novas features) → <em>Em serviço</em> (só manutenção corretiva) → <em>Interrupção gradual</em>.</p>
+</section>
+
+<section class="section">
+  <h2>2. Manutenção e Seus Custos</h2>
+  <p>Manutenção é modificar um programa depois que ele já foi liberado para uso. Muitas pessoas acham que o custo maior é o desenvolvimento, mas na engenharia de software, a <strong>manutenção consome a maior parte do orçamento</strong>.</p>
+  <p>Os custos aumentam à medida que o software envelhece. Fatores que influenciam:</p>
+  <ul>
+    <li><strong>Estabilidade da Equipe:</strong> Se a equipe que criou o software for embora, quem assume gasta muito mais tempo entendendo o código.</li>
+    <li><strong>Idade e Estrutura:</strong> Programas antigos têm estruturas degradadas (o famoso "código espaguete"), ficando difíceis de ler.</li>
+    <li><strong>Qualificação:</strong> Equipes inexperientes demoram mais para dar manutenção.</li>
+  </ul>
+</section>
+
+<section class="section">
+  <h2>3. Lidando com Sistemas Legados</h2>
+  <p>Quando um sistema fica muito antigo, caro e difícil de manter, usamos técnicas de modernização:</p>
+  <div class="step-grid">
+    <div class="step">
+      <strong>Engenharia Reversa</strong>
+      <span>O ato de "desmontar" o sistema para entender como ele funciona. Você olha o código antigo para tentar extrair a documentação e a lógica de negócio que se perdeu no tempo.</span>
+    </div>
+    <div class="step">
+      <strong>Reengenharia</strong>
+      <span>Reestruturar ou reescrever parte do sistema antigo para torná-lo mais fácil de manter, sem alterar a sua funcionalidade externa. É dar uma "cara nova" e organizar a casa.</span>
+    </div>
+    <div class="step">
+      <strong>Decommission</strong>
+      <span>O ato de "aposentar" o software antigo. Ele é desligado definitivamente e substituído por um sistema novo, geralmente mais moderno e que aguenta mais carga.</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>4. Passo a passo de aprendizagem</h2>
+  <div class="checklist">
+    <label class="checkitem" data-lesson="1"><input type="checkbox"><span><strong>Entenda a Evolução</strong><br>Saiba por que o software precisa mudar constantemente.</span></label>
+    <label class="checkitem" data-lesson="2"><input type="checkbox"><span><strong>Compreenda os Custos</strong><br>Saiba por que a manutenção é a fase mais cara do projeto.</span></label>
+    <label class="checkitem" data-lesson="3"><input type="checkbox"><span><strong>Diferencie as Técnicas</strong><br>Não confunda Engenharia Reversa (entender) com Reengenharia (melhorar/reescrever).</span></label>
+    <label class="checkitem" data-lesson="4"><input type="checkbox"><span><strong>Conheça o Fim</strong><br>Saiba o que é Decommission e quando aplicá-lo.</span></label>
+  </div>
+</section>
+
+<section class="section challenge">
+  <h2>Desafio prático</h2>
+  <p>Imagine que você foi contratado por uma prefeitura para analisar um sistema de emissão de impostos criado há 20 anos. O código não tem documentação, ninguém da equipe original trabalha lá e o sistema cai toda semana. Qual técnica (Engenharia Reversa, Reengenharia ou Decommission) você aplicaria primeiro? Justifique.</p>
+</section>
+
+<section class="section" data-quiz aria-labelledby="quiz-modulo-11-titulo">
+  <h2 id="quiz-modulo-11-titulo">Quiz do Módulo 11</h2>
+  <p>Responda às 10 questões sobre evolução e manutenção de software.</p>
+
+  <div data-question data-answer="C">
+    <h3>1. De acordo com as Leis de Lehman, o que acontece com a estrutura de um software que evolui por muito tempo sem manutenção adequada?</h3>
+    <button class="btn" type="button" data-option="A">A) Ela se torna automaticamente mais rápida e segura.</button>
+    <button class="btn" type="button" data-option="B">B) Ela permanece exatamente igual do primeiro dia.</button>
+    <button class="btn" type="button" data-option="C">C) Ela tende a se tornar mais complexa e difícil de entender (aumento da complexidade).</button>
+    <button class="btn" type="button" data-option="D">D) Ela se limpa sozinha com o tempo.</button>
+  </div>
+
+  <div data-question data-answer="A">
+    <h3>2. Qual fase do ciclo de vida consome a maior parte do orçamento de um software maduro?</h3>
+    <button class="btn" type="button" data-option="A">A) Manutenção.</button>
+    <button class="btn" type="button" data-option="B">B) Desenvolvimento inicial.</button>
+    <button class="btn" type="button" data-option="C">C) Criação do design no Figma.</button>
+    <button class="btn" type="button" data-option="D">D) Contratação da equipe.</button>
+  </div>
+
+  <div data-question data-answer="D">
+    <h3>3. O que significa fazer uma "Engenharia Reversa" em um software?</h3>
+    <button class="btn" type="button" data-option="A">A) Jogar o código antigo no lixo e fazer um novo.</button>
+    <button class="btn" type="button" data-option="B">B) Mudar a cor das telas do sistema.</button>
+    <button class="btn" type="button" data-option="C">C) Fazer o sistema voltar para a versão 1.0.</button>
+    <button class="btn" type="button" data-option="D">D) Analisar o código existente para entender como ele funciona e extrair sua lógica (já que a documentação pode ter se perdido).</button>
+  </div>
+
+  <div data-question data-answer="B">
+    <h3>4. A Reengenharia de Software é o processo de:</h3>
+    <button class="btn" type="button" data-option="A">A) Criar um software do zero sem olhar para o passado.</button>
+    <button class="btn" type="button" data-option="B">B) Reestruturar e modificar um sistema legado para torná-lo mais fácil de manter, sem alterar o que ele faz externamente.</button>
+    <button class="btn" type="button" data-option="C">C) Apenas mudar o banco de dados de lugar.</button>
+    <button class="btn" type="button" data-option="D">D) Vender o software para outra empresa.</button>
+  </div>
+
+  <div data-question data-answer="C">
+    <h3>5. O que é o Decommission?</h3>
+    <button class="btn" type="button" data-option="A">A) Um tipo de teste de segurança.</button>
+    <button class="btn" type="button" data-option="B">B) Uma ferramenta de prototipagem.</button>
+    <button class="btn" type="button" data-option="C">C) O ato de aposentar/desligar um software antigo e substituí-lo por um novo.</button>
+    <button class="btn" type="button" data-option="D">D) O envio de um hotfix para produção.</button>
+  </div>
+
+  <div data-question data-answer="A">
+    <h3>6. Sobre a fase "Em serviço" (no ciclo de evolução), é correto afirmar que:</h3>
+    <button class="btn" type="button" data-option="A">A) O software continua útil, mas as únicas mudanças feitas são para mantê-lo operacional (sem novas funcionalidades).</button>
+    <button class="btn" type="button" data-option="B">B) É a fase onde mais se adicionam novas funcionalidades.</button>
+    <button class="btn" type="button" data-option="C">C) O software é desligado definitivamente.</button>
+    <button class="btn" type="button" data-option="D">D) É quando a arquitetura é criada.</button>
+  </div>
+
+  <div data-question data-answer="D">
+    <h3>7. Qual fator NÃO ajuda a diminuir o custo de manutenção de um software?</h3>
+    <button class="btn" type="button" data-option="A">A) Ter uma equipe estável que conhece o sistema.</button>
+    <button class="btn" type="button" data-option="B">B) Manter o código bem documentado e refatorado.</button>
+    <button class="btn" type="button" data-option="C">C) Utilizar padrões de projeto (design patterns) claros.</button>
+    <button class="btn" type="button" data-option="D">D) Deixar o código envelhecer sem documentação e com muita complexidade.</button>
+  </div>
+
+  <div data-question data-answer="B">
+    <h3>8. Quando um software passa por uma "Interrupção gradual", significa que:</h3>
+    <button class="btn" type="button" data-option="A">A) A empresa faliu e o servidor foi desligado sem aviso.</button>
+    <button class="btn" type="button" data-option="B">B) Ele ainda pode ser usado, porém nenhuma funcionalidade nova é adicionada.</button>
+    <button class="btn" type="button" data-option="C">C) Ele foi migrado para a nuvem.</button>
+    <button class="btn" type="button" data-option="D">D) Ele acabou de ser lançado no mercado.</button>
+  </div>
+
+  <div data-question data-answer="A">
+    <h3>9. O que é um "Sistema Legado"?</h3>
+    <button class="btn" type="button" data-option="A">A) Um sistema antigo, porém crítico para o negócio, que muitas vezes é difícil e caro de manter.</button>
+    <button class="btn" type="button" data-option="B">B) Um sistema novo feito em React.</button>
+    <button class="btn" type="button" data-option="C">C) Um software que nunca foi lançado.</button>
+    <button class="btn" type="button" data-option="D">D) Um banco de dados na nuvem.</button>
+  </div>
+
+  <div data-question data-answer="C">
+    <h3>10. Qual a melhor forma de evitar que um software se torne um grande problema de manutenção no futuro?</h3>
+    <button class="btn" type="button" data-option="A">A) Nunca fazer alterações após a entrega.</button>
+    <button class="btn" type="button" data-option="B">B) Contratar apenas programadores iniciantes.</button>
+    <button class="btn" type="button" data-option="C">C) Aplicar boas práticas de engenharia desde o início (código limpo, testes, refatoração) e fazer manutenções contínuas.</button>
+    <button class="btn" type="button" data-option="D">D) Criar toda a documentação em papel.</button>
+  </div>
+
+  <p>
+    <button class="btn primary" type="button" data-quiz-submit>Corrigir quiz</button>
+    <button class="btn" type="button" data-quiz-reset>Refazer quiz</button>
+  </p>
+  <p data-quiz-result role="status" aria-live="polite"></p>
+</section>
+
+    <div class="module-footer">
+      <a class="btn" href="../index.html">← Voltar ao início</a>
+      <a class="btn primary" href="../index.html">Concluir curso →</a>
+    </div>
+  </main>
+</div>
+<script src="../js/progress.js"></script>
+<script src="../js/quiz.js"></script>
+</body>
+</html>
