@@ -1,8 +1,10 @@
 # 📚 Curso de Desenvolvimento de Software
 
-Curso interativo sobre **Desenvolvimento de Software**, organizado em cinco módulos progressivos, desde os fundamentos de Engenharia de Software até temas relacionados à validação, testes, segurança, manutenção e evolução de sistemas.
+[![Acessar o Curso Online](https://img.shields.io/badge/▶%20Acessar%20o%20Curso-Online-blue?style=for-the-badge&logo=github)](https://conrado-100.github.io/Relat-rio-desenvolvimento-software/)
 
-O projeto foi desenvolvido como uma aplicação web estática utilizando HTML, CSS e JavaScript, podendo ser executado localmente ou publicado através do GitHub Pages.
+Curso interativo sobre **Desenvolvimento de Software**, organizado em **duas etapas progressivas** (11 módulos no total), desde os fundamentos de Engenharia de Software até práticas avançadas de metodologias ágeis, testes, DevOps, arquitetura e evolução de sistemas.
+
+O projeto foi desenvolvido como uma aplicação web estática utilizando HTML, CSS e JavaScript puro, podendo ser executado localmente ou publicado através do GitHub Pages.
 
 ---
 
@@ -14,154 +16,69 @@ A proposta é começar pelos conceitos fundamentais e avançar gradualmente para
 
 - 📖 Explicações teóricas
 - 💡 Exemplos práticos
-- 📊 Diagramas
-- ✅ Checklists
-- 🧠 Quizzes
-- 📈 Sistema de acompanhamento de progresso
+- 📊 Diagramas (SVG)
+- ✅ Checklists de aprendizagem
+- 🧠 Quizzes interativos
+- 📈 Sistema de acompanhamento de progresso (via `localStorage`)
 - 🔄 Conteúdo organizado de forma incremental
+- 🏆 Avaliação final desbloqueada apenas ao concluir 100% do curso
 
 ---
 
-## 📚 Estrutura do curso
+## 📚 Estrutura do Curso
 
-O conteúdo está dividido em **cinco módulos**, organizados do nível introdutório ao avançado.
+O conteúdo está dividido em **11 módulos**, separados em duas etapas lógicas.
 
-### 🟢 Módulo 1 — Fundamentos e Engenharia de Software
+### 🟢 Etapa 1 — Fundamentos e Processos
 
+#### Módulo 1 — Fundamentos e Engenharia de Software
 Introdução aos conceitos fundamentais de desenvolvimento de software.
+* O que é software; Engenharia de Software; Ciclo de vida; Modelo Cascata; Metodologias Ágeis; Desenvolvimento incremental; KISS; Happy Path; MVP; Entrevistas; Stakeholders; Usuários; Elicitação, Especificação e Validação de requisitos.
 
-Principais assuntos:
-
-- O que é software
-- Engenharia de Software
-- Ciclo de vida de software
-- Modelo Cascata
-- Metodologias Ágeis
-- Desenvolvimento incremental
-- KISS
-- Happy Path
-- MVP
-- Entrevistas
-- Stakeholders
-- Usuários
-- Elicitação de requisitos
-- Especificação de requisitos
-- Validação de requisitos
-
----
-
-### 🔵 Módulo 2 — Requisitos e Modelagem
-
+#### Módulo 2 — Requisitos e Modelagem
 Aprofundamento da análise dos requisitos e da representação do sistema.
+* Requisitos de usuário, funcionais e não funcionais; Casos de uso; UML; Atores; Fronteira do sistema; Escopo; Histórias de usuário; Story Points; Backlog; Refatoração.
 
-Principais assuntos:
+#### Módulo 3 — Processos de Software, Prototipação e Agile
+* Modelos Cascata e Incremental; Prototipação; Integração e Configuração; Scrum, Sprint, Backlog; Story Points (Fibonacci).
 
-- Requisitos de usuário
-- Requisitos funcionais
-- Requisitos não funcionais
-- Casos de uso
-- UML
-- Atores
-- Fronteira do sistema
-- Escopo
-- Histórias e requisitos
-- Story Points
-- Sequência de Fibonacci
-- Backlog
-- Priorização
-- Refatoração de requisitos
+#### Módulo 4 — Desenvolvimento, Arquitetura e Validação
+* Definição de Stack; Arquitetura; MVC; Serviços e APIs; Boas práticas; Refatoração; Testes Unitários, Integração, Performance e Segurança; Mocks; Pytest.
+
+#### Módulo 5 — Evolução, Segurança e Governança
+* Manutenção; Dependências e Vulnerabilidades; Hard Delete e Soft Delete; Logs e Auditoria; PII, LGPD, NDA; Encoding; Software COTS.
 
 ---
 
-### 🟡 Módulo 3 — Desenvolvimento e Arquitetura
+### 🔵 Etapa 2 — Aprofundamento Técnico
 
-Aborda as decisões tomadas durante a construção de um sistema.
+#### Módulo 6 — Metodologias Ágeis e Scrum
+* Manifesto Ágil; Scrum (Product Owner, Scrum Master, Sprint); XP, Kanban, FDD, TDD; Story Points; Homem-hora.
 
-Principais assuntos:
+#### Módulo 7 — Ferramentas, Gestão e Prototipagem
+* IDEs (VS Code, IntelliJ, Eclipse, Unity); Prototipagem (Figma, Sketch); Ferramentas de gestão (Jira, Trello, Slack); Software COTS.
 
-- Desenvolvimento de software
-- Definição da Stack
-- Linguagens
-- Frameworks
-- Banco de dados
-- Nuvem
-- Arquitetura de software
-- MVC
-- Serviços
-- APIs
-- Integração com sistemas externos
-- Mensageria
-- Segurança
-- Clean Code
-- Code Style
-- Padrões de commit
-- GitHub Workflow
-- GitHub Actions
-- Organização da equipe
-- Front-end
-- Back-end
-- Product Owner
-- Arquiteto
-- DBA
-- UI/UX
-- DevOps
+#### Módulo 8 — Qualidade e Estratégias de Teste
+* Verificação vs. Validação; Pirâmide de Testes; Alfa, Beta, Smoke, Regressão, Carga, Segurança, E2E; TDD; Ferramentas (JUnit, Playwright, Postman, K6).
+
+#### Módulo 9 — DevOps, Nuvem e Operações
+* Computação em Nuvem (IaaS, PaaS, SaaS); Deploy; CI/CD (GitHub Actions); Hotfix; Rollback; Killswitch.
+
+#### Módulo 10 — Arquitetura e Projeto de Software
+* Projeto de Arquitetura, Banco de Dados e Interface; Modelo Espiral; Análise de riscos.
+
+#### Módulo 11 — Manutenção, Evolução e Legado
+* Leis de Lehman; Custos de Manutenção; Engenharia Reversa; Reengenharia; Decommission; Sistemas Legados.
 
 ---
 
-### 🟠 Módulo 4 — Validação e Testes
+## 🏆 Avaliação Final
 
-Focado na verificação da qualidade e do comportamento do software.
-
-Principais assuntos:
-
-- Validação de software
-- Testes de software
-- Testes unitários
-- Testes de integração
-- Testes de performance
-- Testes de segurança
-- Testes através de simulações
-- Pytest
-- Load Test
-- Mock
-- Testes independentes
-- Testes não monolíticos
-- Dados reais para testes
-- Testes Beta
-- Cobertura de testes
+Após concluir os 11 módulos (marcando todos os checklists), o usuário desbloqueia a página de **Questões Finais** (`questoes-finais.html`), um simulado com 15 questões objetivas cobrindo todo o conteúdo do curso, com correção automática na tela.
 
 ---
 
-### 🔴 Módulo 5 — Manutenção, Segurança e Evolução
-
-Aborda o que acontece com o software depois de desenvolvido e entregue.
-
-Principais assuntos:
-
-- Manutenção de software
-- Evolução de sistemas
-- Bibliotecas obsoletas
-- Vulnerabilidades
-- Deprecated
-- Refatoração
-- Hard Delete
-- Soft Delete
-- Logs
-- Auditoria
-- PII
-- LGPD
-- GDPR
-- NDA
-- Encoding
-- pt-BR e pt-PT
-- Software Off-The-Shelf
-- COTS
-- Segurança
-- Evolução tecnológica
-
----
-
-# 🧭 Organização do projeto
+## 🧭 Organização do Projeto
 
 A estrutura principal do projeto é:
 
@@ -181,4 +98,11 @@ A estrutura principal do projeto é:
     ├── modulo-2.html
     ├── modulo-3.html
     ├── modulo-4.html
-    └── modulo-5.html
+    ├── modulo-5.html
+    ├── modulo-6.html
+    ├── modulo-7.html
+    ├── modulo-8.html
+    ├── modulo-9.html
+    ├── modulo-10.html
+    ├── modulo-11.html
+    └── questoes-finais.html
